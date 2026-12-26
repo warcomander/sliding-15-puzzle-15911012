@@ -1,9 +1,10 @@
 # Sliding 15-Puzzle Blitz: Fastest Solver
 
-Exact optimal solver for the 4x4 sliding 15-puzzle: A* search guided by two
-additive pattern-database divisions (rows and columns), with the tables
-stored as packed residuals. See the docstring in `main.py` for the method
-and `build_tables.py` for how the tables are regenerated.
+Exact optimal solver for the 4x4 sliding 15-puzzle: A* search guided by
+three additive pattern-database divisions (rows, columns and blocks),
+with the tables stored as packed residuals. See the docstring in
+`main.py` for the method and `build_tables.py` for how the tables are
+regenerated.
 
 Entry for the make.fun bounty
 [Sliding 15-Puzzle Blitz: Fastest Solver](https://make.fun/bounty/u-bryanphan-sliding-15-puzzle-blitz-fastest-solver-15911012).
